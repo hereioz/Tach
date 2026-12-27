@@ -54,3 +54,7 @@ Settings and electricity history are in `%APPDATA%\Tach`.
 The `.bin` files in `assets` are signed modules from the PawnIO.Modules project (LGPL 2.1 or later), taken from LibreHardwareMonitorLib 0.9.6.
 
 Their source is at [namazso/PawnIO.Modules](https://github.com/namazso/PawnIO.Modules). `DESIGN.md` is adapted from [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (MIT). Both licences are in `licenses`.
+
+## License
+
+Tach's own code is under the [MIT License](LICENSE). The PawnIO modules in `assets` stay under LGPL 2.1.
